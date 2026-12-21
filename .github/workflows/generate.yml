@@ -1,0 +1,51 @@
+name: Generate IPTV playlist
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: generate-playlist
+  cancel-in-progress: false
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Start upstream IPTV service
+        run: |
+          docker run -d --init --name iptv -p 1905:1905 \
+            -e mport=1905 -e mupdateInterval=6 \
+            -e TZ=Asia/Shanghai \
+            akiralereal/iptv:latest
+          ok=0
+          for i in $(seq 1 60); do
+            if curl -sf http://127.0.0.1:1905/interface.m3u -o /tmp/raw.m3u; then ok=1; break; fi
+            sleep 10
+          done
+          if [ "$ok" != 1 ]; then docker logs --tail 100 iptv; exit 1; fi
+          wc -l /tmp/raw.m3u
+      - name: Wait for channel refresh
+        run: |
+          # 首次抓取需要几分钟；轮询清单条数，稳定或超时后继续
+          prev=0
+          for i in $(seq 1 30); do
+            curl -sf http://127.0.0.1:1905/interface.m3u -o /tmp/raw.m3u || true
+            n=$(grep -c '^#EXTINF' /tmp/raw.m3u || true)
+            n=${n:-0}
+            echo "channels=$n"
+            if [ "$n" -gt 50 ] && [ "$n" = "$prev" ]; then break; fi
+            prev=$n; sleep 20
+          done
+          curl -sf http://127.0.0.1:1905/interface.m3u -o /tmp/raw.m3u
+      - name: Filter direct channels only
+        run: python3 scripts/filter.py /tmp/raw.m3u playlist.m3u playlist.txt
+      - name: Commit playlist
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add playlist.m3u playlist.txt
+          git diff --cached --quiet || git commit -m "Update playlist $(date -u +%F' '%T' UTC')"
+          git push
