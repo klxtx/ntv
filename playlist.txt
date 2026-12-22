@@ -150,6 +150,14 @@ RTHK32,https://cdn.qd.je/163189/rthk32
 福州综合,https://live.zohi.tv/video/s10001-fztv-1/index.m3u8
 福州生活,https://live.zohi.tv/video/s10001-fztv-3/index.m3u8
 福州少儿,https://live.zohi.tv/video/s10001-fztv-4/index.m3u8
+漳州新闻综合,https://live4-fuyun.fjtv.net/hb_zztv/sd/live.m3u8?_upt=9fda8f7b1797957754
+三明综合,https://live4-fuyun.fjtv.net/hb_smtv/sd/live.m3u8?_upt=199d53da1797957754
+泉州新闻综合,https://live4-fuyun.fjtv.net/hb_qztv/sd/live.m3u8?_upt=e54665541797957754
+南平综合,https://live4-fuyun.fjtv.net/hb_nptv/sd/live.m3u8?_upt=a9618b491797957754
+龙岩综合,https://live4-fuyun.fjtv.net/hb_lytv/sd/live.m3u8?_upt=8404304a1797957754
+莆田新闻综合,https://live4-fuyun.fjtv.net/hb_puttv/sd/live.m3u8?_upt=9ea655e91797957754
+平潭综合,https://live4-fuyun.fjtv.net/hb_pttv/sd/live.m3u8?_upt=43887ae51797957754
+宁德新闻综合,https://live4-fuyun.fjtv.net/hb_ndtv/sd/live.m3u8?_upt=937698b01797957754
 晋江电视台,https://live.ijjnews.com/jjtv/sd/live.m3u8
 石狮新闻综合,https://live-new.chinashishi.net/SSTV/sd/live.m3u8
 宁德新闻综合,https://live.0593tv.cn/live/aedcnbnyl2jd.m3u8
