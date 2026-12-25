@@ -52,8 +52,8 @@ Family,https://family-rakuten-tv-uk.fast.rakuten.tv/v1/manifest/0547f18649bd788b
 福州少儿,https://live.zohi.tv/video/s10001-fztv-4/index.m3u8
 Kartoon Channel,https://lightning-fnf-samsungaus.amagi.tv/playlist.m3u8
 教育,#genre#
-洛阳科教,https://live.lytv.com.cn/live/LYTV2.m3u8
 南京教育科技,https://nklive.nbs.cn/hls/18f88094-0532-427e-8933-e29a481942a0/index.m3u8
+洛阳科教,https://live.lytv.com.cn/live/LYTV2.m3u8
 文旅,#genre#
 CGTN Documentary,https://english-livebkali.cgtn.com/live/doccgtn.m3u8
 China Travel,https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
@@ -112,6 +112,21 @@ Reality,https://reality-rakuten-tv-uk.fast.rakuten.tv/v1/manifest/0547f18649bd78
 快速路大润发方向,https://video10.qtv.com.cn/sxt1/manifest.m3u8
 胶宁高架福州路口,https://video10.qtv.com.cn/sxt3/manifest.m3u8
 胶宁高架银川西路口,https://video10.qtv.com.cn/sxt2/manifest.m3u8
+江苏,#genre#
+扬州新闻,https://yztv-wshls.yzbtv.cn/live/8bb.m3u8
+扬州民生,https://yztv-wshls.yzbtv.cn/live/8bd.m3u8
+江都频道,https://yztv-wshls.yzbtv.cn/live/8c1.m3u8
+邗江频道,https://yztv-wshls.yzbtv.cn/live/8c3.m3u8
+南京新闻综合,https://nklive1.nbs.cn/hls/0070b6da-9498-4a82-b76d-814dc663c686/index.m3u8
+南京教育科技,https://nklive.nbs.cn/hls/18f88094-0532-427e-8933-e29a481942a0/index.m3u8
+南京十八·生活,https://nklive2.nbs.cn/hls/5ebd57e4-805b-4afa-a3db-17869e66fd13/index.m3u8
+南京文旅纪录,https://nklive.nbs.cn/hls/cf27b244-95c1-4335-b78c-e9aac337f18d/index.m3u8
+苏州新闻综合,https://live-auth.51kandianshi.com/szgd/csztv1.m3u8
+苏州社会经济,https://live-auth.51kandianshi.com/szgd/csztv2.m3u8
+苏州文化生活,https://live-auth.51kandianshi.com/szgd/csztv3.m3u8
+苏州电影娱乐,https://live-auth.51kandianshi.com/szgd/csztv4.m3u8
+苏州生活资讯,https://live-auth.51kandianshi.com/szgd/csztv5.m3u8
+苏州4K,https://live-auth.51kandianshi.com/szgd/csztv4k_4k.m3u8
 香港,#genre#
 耀才财经,https://v3.mediacast.hk/webcast/bshdlive-pc/playlist.m3u8
 TVB新闻,https://cdn6.cc.cd/163189/wxxw
@@ -143,21 +158,6 @@ RTHK32,https://cdn.qd.je/163189/rthk32
 洛阳新闻综合,https://live.lytv.com.cn/live/LYTV1.m3u8
 洛阳科教,https://live.lytv.com.cn/live/LYTV2.m3u8
 洛阳文旅,https://live.lytv.com.cn/live/LYTV3.m3u8
-江苏,#genre#
-扬州新闻,https://yztv-wshls.yzbtv.cn/live/8bb.m3u8
-扬州民生,https://yztv-wshls.yzbtv.cn/live/8bd.m3u8
-江都频道,https://yztv-wshls.yzbtv.cn/live/8c1.m3u8
-邗江频道,https://yztv-wshls.yzbtv.cn/live/8c3.m3u8
-南京新闻综合,https://nklive1.nbs.cn/hls/0070b6da-9498-4a82-b76d-814dc663c686/index.m3u8
-南京教育科技,https://nklive.nbs.cn/hls/18f88094-0532-427e-8933-e29a481942a0/index.m3u8
-南京十八·生活,https://nklive2.nbs.cn/hls/5ebd57e4-805b-4afa-a3db-17869e66fd13/index.m3u8
-南京文旅纪录,https://nklive.nbs.cn/hls/cf27b244-95c1-4335-b78c-e9aac337f18d/index.m3u8
-苏州新闻综合,https://live-auth.51kandianshi.com/szgd/csztv1.m3u8
-苏州社会经济,https://live-auth.51kandianshi.com/szgd/csztv2.m3u8
-苏州文化生活,https://live-auth.51kandianshi.com/szgd/csztv3.m3u8
-苏州电影娱乐,https://live-auth.51kandianshi.com/szgd/csztv4.m3u8
-苏州生活资讯,https://live-auth.51kandianshi.com/szgd/csztv5.m3u8
-苏州4K,https://live-auth.51kandianshi.com/szgd/csztv4k_4k.m3u8
 青海,#genre#
 格尔木新闻综合,https://miku-live-hls-gemwkl-tv.geermurmt.cn/gemwkl-tv/xwzh.m3u8?sign=bd290c67d513b07aa49842b8aedd02c2&t=1876791311
 海东综合频道,https://hls-hdapp.hdhhy.cn/ashh-tv/zhds.m3u8?sign=26c873e6e3d94ba02aa78c0fbf326dfd&t=1886228277
