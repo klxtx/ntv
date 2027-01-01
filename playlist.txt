@@ -7,7 +7,7 @@ Outdoor Channel,https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00718-outdoorchan
 湖南卫视,http://192.151.150.154/live/hnwshd.m3u8
 浙江卫视,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
 国际,#genre#
-CNN,https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8
+CNN,https://p13.usnlive.com/stream/cnn.m3u8
 GB News,https://rakutenaa-lightning-gbnews-rakuten-ccoa9.amagi.tv/playlist/rakutenAA-lightning-gbnews-rakuten/playlist.m3u8
 RT News,https://rt-glb.rttv.com/dvr/rtnews/playlist_4500Kb.m3u8
 TV Brics,https://chibrics.mediacdn.ru/cdn/brics/chinese/tracks-v1a1/mono.m3u8
@@ -150,14 +150,14 @@ RTHK32,https://cdn.qd.je/163189/rthk32
 福州综合,https://live.zohi.tv/video/s10001-fztv-1/index.m3u8
 福州生活,https://live.zohi.tv/video/s10001-fztv-3/index.m3u8
 福州少儿,https://live.zohi.tv/video/s10001-fztv-4/index.m3u8
-漳州新闻综合,https://live4-fuyun.fjtv.net/hb_zztv/sd/live.m3u8?_upt=536f15981798796032
-三明综合,https://live4-fuyun.fjtv.net/hb_smtv/sd/live.m3u8?_upt=6f4e3c371798796032
-泉州新闻综合,https://live4-fuyun.fjtv.net/hb_qztv/sd/live.m3u8?_upt=4ebd68ae1798796032
-南平综合,https://live4-fuyun.fjtv.net/hb_nptv/sd/live.m3u8?_upt=1fb9bcf21798796032
-龙岩综合,https://live4-fuyun.fjtv.net/hb_lytv/sd/live.m3u8?_upt=27c58eaf1798796032
-莆田新闻综合,https://live4-fuyun.fjtv.net/hb_puttv/sd/live.m3u8?_upt=37a8c1141798796032
-平潭综合,https://live4-fuyun.fjtv.net/hb_pttv/sd/live.m3u8?_upt=329d5d331798796032
-宁德新闻综合,https://live4-fuyun.fjtv.net/hb_ndtv/sd/live.m3u8?_upt=5d820c871798796032
+漳州新闻综合,https://live4-fuyun.fjtv.net/hb_zztv/sd/live.m3u8?_upt=7d1a744d1798842919
+三明综合,https://live4-fuyun.fjtv.net/hb_smtv/sd/live.m3u8?_upt=cc85cfd11798842919
+泉州新闻综合,https://live4-fuyun.fjtv.net/hb_qztv/sd/live.m3u8?_upt=538895ca1798842919
+南平综合,https://live4-fuyun.fjtv.net/hb_nptv/sd/live.m3u8?_upt=6d0912531798842919
+龙岩综合,https://live4-fuyun.fjtv.net/hb_lytv/sd/live.m3u8?_upt=171d006b1798842919
+莆田新闻综合,https://live4-fuyun.fjtv.net/hb_puttv/sd/live.m3u8?_upt=18a3e1861798842919
+平潭综合,https://live4-fuyun.fjtv.net/hb_pttv/sd/live.m3u8?_upt=950005391798842919
+宁德新闻综合,https://live4-fuyun.fjtv.net/hb_ndtv/sd/live.m3u8?_upt=e80be9bc1798842919
 晋江电视台,https://live.ijjnews.com/jjtv/sd/live.m3u8
 石狮新闻综合,https://live-new.chinashishi.net/SSTV/sd/live.m3u8
 宁德新闻综合,https://live.0593tv.cn/live/aedcnbnyl2jd.m3u8
